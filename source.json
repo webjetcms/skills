@@ -1,7 +1,7 @@
 {
   "sourceRepository": "https://github.com/webjetcms/webjetcms",
-  "sourceCommit": "a6e55e9cd5a2cd863872b6eaf1b4a55961aa2e45",
-  "contentHash": "a616a8243e89d20d59a54371a7ca093a7d09a76cf2cf33ee95c4e27ac4f79da1",
+  "sourceCommit": "73bc07b6f5c19fd9880a93a6a39212fdb83c2e38",
+  "contentHash": "d4b35029ad7ffcae099391aef03bcba158a158b52f2920fd93de7eb70fd8fc96",
   "skills": [
     "wj-accessibility",
     "wj-add-javadoc",
