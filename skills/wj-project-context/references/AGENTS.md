@@ -13,7 +13,7 @@ Start here, then read the topic relevant to the task. These references describe 
 
 ## Runtime and build stack
 
-The source of truth is [build.gradle](https://github.com/webjetcms/webjetcms/blob/73bc07b6f5c19fd9880a93a6a39212fdb83c2e38/build.gradle), the [Gradle wrapper](https://github.com/webjetcms/webjetcms/blob/73bc07b6f5c19fd9880a93a6a39212fdb83c2e38/gradle/wrapper/gradle-wrapper.properties), the [admin package manifest](https://github.com/webjetcms/webjetcms/blob/73bc07b6f5c19fd9880a93a6a39212fdb83c2e38/src/main/webapp/admin/v9/package.json) and the [browser-test manifest](https://github.com/webjetcms/webjetcms/blob/73bc07b6f5c19fd9880a93a6a39212fdb83c2e38/src/test/webapp/package.json). Version ranges such as `7.0.+` are declarations, not resolved patch versions.
+The source of truth is [build.gradle](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/build.gradle), the [Gradle wrapper](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/gradle/wrapper/gradle-wrapper.properties), the [admin package manifest](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/src/main/webapp/admin/v9/package.json) and the [browser-test manifest](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/src/test/webapp/package.json). Version ranges such as `7.0.+` are declarations, not resolved patch versions.
 
 | Area | Current core configuration |
 | --- | --- |
@@ -73,6 +73,7 @@ Use an installed `wj-*` skill when it fits the task. The skill catalog and each 
 - Match the surrounding Java and JavaScript style. Write new code comments, JavaDoc/JSDoc and test descriptions in English. Preserve localized UI strings, fixtures and assertions that intentionally check translated text; documentation language follows its target folder.
 - Read runtime configuration through `Constants` and translations through `Prop`; see the system and utilities references for lifecycle and bundle selection. Do not hardcode a customer installation name or domain.
 - Check permissions on the server and preserve CSRF protection. Menu visibility and `noperms` CSS do not authorize an operation.
+- Put editor tools such as form statistics under `/admin/rest/` with permission checks and CSRF protection. Public services use `/rest/v1/` and the shared `PublicRestError` contract. For a new public endpoint, a version change or an error response, use the [wj-public-rest skill](../../wj-public-rest/SKILL.md).
 - Distinguish the selected administration domain, public-request domain and MultiWeb tenant ID. A repository interface alone does not scope every query or authorize access to an ID.
 - Follow the complete save workflow. Direct entity saves can bypass permission checks, history, scheduling, related records, audit or cache invalidation.
 - Treat JSON serialization, HTML escaping, HTML sanitization and URL/path validation as separate operations. `JsonTools.prepare4Json` is not a general security boundary.

@@ -1,7 +1,7 @@
 {
   "sourceRepository": "https://github.com/webjetcms/webjetcms",
-  "sourceCommit": "73bc07b6f5c19fd9880a93a6a39212fdb83c2e38",
-  "contentHash": "d4b35029ad7ffcae099391aef03bcba158a158b52f2920fd93de7eb70fd8fc96",
+  "sourceCommit": "956d062256294b9e6be3c2a39348a91189c26831",
+  "contentHash": "191d877da1a5fd9452aea61d533518a5b6808e6df5743d880441bfb08f285dd5",
   "skills": [
     "wj-accessibility",
     "wj-add-javadoc",
@@ -23,6 +23,7 @@
     "wj-gh-issue-from-grill",
     "wj-page-builder",
     "wj-project-context",
+    "wj-public-rest",
     "wj-qa-browser",
     "wj-sales-features",
     "wj-setup",
