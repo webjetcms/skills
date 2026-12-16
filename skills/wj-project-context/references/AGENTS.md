@@ -13,7 +13,7 @@ Start here, then read the topic relevant to the task. These references describe 
 
 ## Runtime and build stack
 
-The source of truth is [build.gradle](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/build.gradle), the [Gradle wrapper](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/gradle/wrapper/gradle-wrapper.properties), the [admin package manifest](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/src/main/webapp/admin/v9/package.json) and the [browser-test manifest](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/src/test/webapp/package.json). Version ranges such as `7.0.+` are declarations, not resolved patch versions.
+The source of truth is [build.gradle](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/build.gradle), the [Gradle wrapper](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/gradle/wrapper/gradle-wrapper.properties), the [admin package manifest](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/src/main/webapp/admin/v9/package.json) and the [browser-test manifest](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/src/test/webapp/package.json). Version ranges such as `7.0.+` are declarations, not resolved patch versions.
 
 | Area | Current core configuration |
 | --- | --- |

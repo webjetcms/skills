@@ -1,7 +1,7 @@
 {
   "sourceRepository": "https://github.com/webjetcms/webjetcms",
-  "sourceCommit": "956d062256294b9e6be3c2a39348a91189c26831",
-  "contentHash": "191d877da1a5fd9452aea61d533518a5b6808e6df5743d880441bfb08f285dd5",
+  "sourceCommit": "9da3895b2c72375472825e7a4c2fecec364aded2",
+  "contentHash": "fe2cd187ac8cccd6cc92cf58fb87c7c88774be475aed291841e894abb28b1da0",
   "skills": [
     "wj-accessibility",
     "wj-add-javadoc",
@@ -12,6 +12,7 @@
     "wj-code-review",
     "wj-codeceptjs",
     "wj-codeceptjs-check",
+    "wj-codeql",
     "wj-confirm-issue",
     "wj-content-marketing",
     "wj-create-feature-video",

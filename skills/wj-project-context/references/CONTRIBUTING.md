@@ -11,7 +11,7 @@ These commands and paths describe the core checkout. For a customer project, ins
 3. Locate the current implementation and its callers, configuration, translations and tests. Treat prose and old comments as guidance to verify against code.
 4. Make the smallest complete change, run the relevant checks, and report the result and any verification gaps.
 
-In WebJET core, agents must not create Git commits on any branch. Leave changes uncommitted for the user. Always work on the currently checked-out branch, including `main`, `hotfix/*`, `feature/*` or any other branch. Agents must never create, switch, rename or delete branches; creating and managing branches is exclusively the developer's responsibility. The repository's [contribution guide](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/CONTRIBUTING.md) describes PR targets: features target `main`, hotfixes target their corresponding `hotfix/YEAR.0-main` branch. Do not rebase, merge or publish as a routine documentation or coding step.
+In WebJET core, agents must not create Git commits on any branch. Leave changes uncommitted for the user. Always work on the currently checked-out branch, including `main`, `hotfix/*`, `feature/*` or any other branch. Agents must never create, switch, rename or delete branches; creating and managing branches is exclusively the developer's responsibility. The repository's [contribution guide](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/CONTRIBUTING.md) describes PR targets: features target `main`, hotfixes target their corresponding `hotfix/YEAR.0-main` branch. Do not rebase, merge or publish as a routine documentation or coding step.
 
 ## Build and run the core
 
@@ -26,6 +26,7 @@ Run from the core repository root unless a directory is specified:
 | Purpose | Command |
 | --- | --- |
 | Compile Java | `./gradlew compileJava` |
+| Generate `build/codeql/report.html` without opening a browser | `./ant/codeql.sh --agent` (always use `--agent` for agent runs) |
 | Install admin dependencies | `npm --prefix src/main/webapp/admin/v9 install` |
 | Build admin production assets | `./gradlew npmbuild` or `npm --prefix src/main/webapp/admin/v9 run prod` |
 | Watch frontend sources | `./gradlew npmwatch` or `npm --prefix src/main/webapp/admin/v9 run watch` |
@@ -33,7 +34,7 @@ Run from the core repository root unless a directory is specified:
 | Stop this checkout's server | `./gradlew appStop` |
 | Package the standard client WAR | `./gradlew war` |
 
-The startup example uses POSIX environment syntax. Windows task variants are in `.vscode/tasks.json`. Gretty defaults to HTTP 80, HTTPS 443 and debugger 5005; use `-PhttpPort=8080 -PhttpsPort=8443 -PdebugPort=5006` for another local instance. Match the URL and hostname to the chosen profile and local domain setup. See [installation](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/docs/sk/developer/install/README.md), but use current build files when old documentation examples disagree.
+The startup example uses POSIX environment syntax. Windows task variants are in `.vscode/tasks.json`. Gretty defaults to HTTP 80, HTTPS 443 and debugger 5005; use `-PhttpPort=8080 -PhttpsPort=8443 -PdebugPort=5006` for another local instance. Match the URL and hostname to the chosen profile and local domain setup. See [installation](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/docs/sk/developer/install/README.md), but use current build files when old documentation examples disagree.
 
 ## Java tests
 

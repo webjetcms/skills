@@ -50,7 +50,7 @@ Paths below refer to the current core checkout. In customer projects, verify the
 ## Criteria Membership Lists
 
 - Use `JpaTools.in(field, values, builder)` / `notIn` for unbounded Criteria collections; these share `DB.getInClauseMaxItems()` with SQL helpers. Keep caller guards when empty input means omitting a filter.
-- Bound repository collection parameters follow a different EclipseLink path; see the [SQL membership audit](https://github.com/webjetcms/webjetcms/blob/956d062256294b9e6be3c2a39348a91189c26831/docs/en/developer/backend/sql-in-condition-audit.md#orm-findings-criteria-literals-differ-from-bound-collection-parameters) before changing those queries.
+- Bound repository collection parameters follow a different EclipseLink path; see the [SQL membership audit](https://github.com/webjetcms/webjetcms/blob/9da3895b2c72375472825e7a4c2fecec364aded2/docs/en/developer/backend/sql-in-condition-audit.md#orm-findings-criteria-literals-differ-from-bound-collection-parameters) before changing those queries.
 
 ## Security, translation and serialization
 
